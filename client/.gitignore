@@ -28,3 +28,5 @@ server/.env
 server/uploads/
 client/node_modules/
 server/node_modules/
+mongosh-2.8.3-win32-x64/
+server/uploads/
